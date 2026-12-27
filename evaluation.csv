@@ -1,0 +1,4 @@
+test_id,expected_behavior,actual_behavior
+T01,"Four approved documents are ingested with source and page identifiers.","Record after testing"
+T02,"Eight labeled queries include at least two unsupported cases.","Record after testing"
+T03,"The application shows an evidence excerpt and an explicit abstention.","Record after testing"
